@@ -1,10 +1,12 @@
 # 👋 Hi, I'm Ibrahem Ali!
 
-I'm a passionate **Data Science & AI student** focused on building intelligent, explainable, and scalable systems. My work spans across **Computer Vision**, **Explainable AI**, and **Multimodal Retrieval-Augmented Generation (RAG)** applications, often combining deep learning with practical software engineering.
+I'm an **AI & Software Engineer** specializing in building intelligent, scalable, and production-ready systems. My work combines **AI Agents, LLM Applications, Software Architecture, Data Engineering, and Full-Stack Development**, turning complex business requirements into reliable software solutions.
 
-- 💬 I love working on real-world problems with strong reasoning, explainability, and impact.
-- 🌍 Currently exploring multilingual LLM pipelines and real-time AI systems.
-- 🚀 Always excited to collaborate on AI, IR, and XAI projects.
+- 🤖 Building multi-agent systems, RAG applications, and intelligent automation platforms.
+- ⚙️ Designing scalable architectures, backend services, and end-to-end data pipelines.
+- 🧠 Developing machine learning, computer vision, and multimodal AI solutions.
+- 🔗 Integrating AI capabilities into real-world business applications and existing software ecosystems.
+- 🚀 Passionate about technical innovation, system optimization, and building impactful products from concept to production.
 
 ---
 
