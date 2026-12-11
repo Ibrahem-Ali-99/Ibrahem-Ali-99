@@ -1,54 +1,129 @@
-# 👋 Hi, I'm Ibrahem Ali!
+# Ibrahem Ali
 
-I'm an **AI & Software Engineer** specializing in building intelligent, scalable, and production-ready systems. My work combines **AI Agents, LLM Applications, Software Architecture, Data Engineering, and Full-Stack Development**, turning complex business requirements into reliable software solutions.
+**AI Engineer · Software Engineering · LLM Infrastructure · Data Engineering**
 
-- 🤖 Building multi-agent systems, RAG applications, and intelligent automation platforms.
-- ⚙️ Designing scalable architectures, backend services, and end-to-end data pipelines.
-- 🧠 Developing machine learning, computer vision, and multimodal AI solutions.
-- 🔗 Integrating AI capabilities into real-world business applications and existing software ecosystems.
-- 🚀 Passionate about technical innovation, system optimization, and building impactful products from concept to production.
+I build AI-enabled software that connects models, business processes and data infrastructure. My focus is on grounded retrieval, reliable APIs, controlled automation, measurable model behavior and systems that make their decisions inspectable.
+
+[LinkedIn](https://www.linkedin.com/in/ibrahem-ali-723059280/) · [Email](mailto:ibrahemali773@gmail.com) · [All repositories](https://github.com/Ibrahem-Ali-99?tab=repositories)
 
 ---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ibrahem-ali-723059280/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ibrahemali773@gmail.com) 
+## Selected engineering projects
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+| Project | Engineering focus |
+| :--- | :--- |
+| **[ATLAS 2.0](https://github.com/Ibrahem-Ali-99/ATLAS)** | Agentic RAG, multi-tenant CRM and business workflow execution |
+| **[NEXUS](https://github.com/Ibrahem-Ali-99/nexus)** | Policy-aware LLM routing, governance and evaluation infrastructure |
+| **[NEXUS OPS](https://github.com/Ibrahem-Ali-99/nexus-ops)** | Private AI inference and human-controlled business automation |
+| **[TITAN](https://github.com/Ibrahem-Ali-99/TITAN)** | Streaming data, lake processing and reliable analytics publication |
+| **[VocalMind](https://github.com/Ibrahem-Ali-99/VocalMind)** | Conversational AI, speech processing and evidence-based explainability |
+
+### 01 / ATLAS 2.0 — AI Business Workspace
+
+*Independent engineering project · Release candidate*
+
+[![ATLAS workspace overview with synthetic business records](https://raw.githubusercontent.com/Ibrahem-Ali-99/ATLAS/main/apps/web-rebuild/public/portfolio/01-overview.png)](https://github.com/Ibrahem-Ali-99/ATLAS)
+
+A multi-tenant workspace combining customer management, document and CRM-grounded assistants, operational intelligence and visual workflow automation. Agent runs investigate inquiries, propose actions and pause for human approval before consequential writes or external effects.
+
+**Engineering:** FastAPI modular monolith · Next.js · TypeScript · PostgreSQL/pgvector · hybrid retrieval · MCP tools · approval checkpoints · tenant isolation.
+
+**Evidence:** Recall@5 of **92.86%** on Plover Dock and **80.56%** on the later Orry Beacon acceptance set. Orry Beacon recorded 100% abstention and 50% factual correctness under the evaluated configuration; retrieval and answer quality remain distinct. The release is not a commercial deployment.
+
+[Repository](https://github.com/Ibrahem-Ali-99/ATLAS) · [Architecture](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/architecture.md) · [Retrieval evaluation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/assistant-rag-evaluation.md) · [Static showcase documentation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/SHOWCASE.md)
+
+### 02 / NEXUS — Enterprise AI Gateway
+
+*Independent engineering project · Self-hosted evaluation release candidate*
+
+[![NEXUS gateway overview with synthetic tenant traffic and usage](https://raw.githubusercontent.com/Ibrahem-Ali-99/nexus/main/docs/evidence/screenshots/overview/overview.png)](https://github.com/Ibrahem-Ali-99/nexus)
+
+An OpenAI-compatible gateway that routes requests through tenant-specific privacy, residency, capability and budget constraints. It records routing decisions, enforces policy across fallbacks and gates routing changes on evaluation evidence. The management console exposes model behavior, usage, cost and regression results.
+
+**Engineering:** Python · FastAPI · PostgreSQL/pgvector · Redis · Next.js · provider adapters · streaming · evaluation gates.
+
+**Evidence:** **711 requests/s** with zero errors at concurrency 64 in a local mock-upstream benchmark on four pinned CPUs—not production throughput. Learned routing remains disabled because its acceptance gate failed.
+
+[Repository](https://github.com/Ibrahem-Ali-99/nexus) · [Architecture](https://github.com/Ibrahem-Ali-99/nexus/blob/main/docs/ARCHITECTURE.md) · [Benchmarks](https://github.com/Ibrahem-Ali-99/nexus/tree/main/benchmarks) · [Local showcase documentation](https://github.com/Ibrahem-Ali-99/nexus/blob/main/docs/SHOWCASE.md)
+
+### 03 / NEXUS OPS — Private AI Business Automation
+
+*Independent engineering project · Self-hosted stack and static public showcase*
+
+[![NEXUS OPS operations command center with synthetic records](https://raw.githubusercontent.com/Ibrahem-Ali-99/nexus-ops/main/docs/assets/screenshots/operations-overview.png)](https://github.com/Ibrahem-Ali-99/nexus-ops)
+
+A self-hosted automation platform for email triage, finance, sales and customer support. Local models propose structured decisions; deterministic rules validate them; operators review consequential actions through an auditable approval interface.
+
+**Engineering:** n8n · Ollama/Qwen · PostgreSQL · EspoCRM · FastAPI · React · Docker Compose.
+
+**Evidence:** **100%** email label accuracy on a frozen synthetic holdout of 120 records; **75/75** correct automatic routes (62.5% automation coverage); **15/15** correct invoice reconciliations on a separate fixture matrix. Invoice extraction still requires human verification.
+
+[Repository](https://github.com/Ibrahem-Ali-99/nexus-ops) · [Architecture](https://github.com/Ibrahem-Ali-99/nexus-ops/blob/main/docs/architecture.md) · [Technical evaluation](https://github.com/Ibrahem-Ali-99/nexus-ops/blob/main/docs/phase-7b-final-evaluation.md) · [Interactive showcase](https://nexus-ops-xf9.pages.dev) · [Showcase verification](https://github.com/Ibrahem-Ali-99/nexus-ops/blob/main/docs/phase-9f-public-showcase.md)
+
+### 04 / TITAN — Real-Time Data Intelligence Platform
+
+*Independent engineering project · Workstation-scale stack and static public showcase*
+
+<a href="https://github.com/Ibrahem-Ali-99/TITAN"><img src="https://raw.githubusercontent.com/Ibrahem-Ali-99/TITAN/master/docs/assets/v021-portfolio/overview-dark-1440x900-full.png" alt="TITAN operations console showing synthetic commerce data and publication health" width="460"></a>
+
+An event-driven commerce analytics platform covering ingestion, lake processing, warehouse modeling, data quality, orchestration and demand forecasting. It implements at-least-once delivery with idempotent persistence and publishes warehouse snapshots only after validation.
+
+**Engineering:** Kafka · Spark · MinIO/Parquet · PostgreSQL · ClickHouse · dbt · Dagster · FastAPI · Next.js.
+
+**Evidence:** Approximately **1,185 Kafka producer acknowledgements/s** across 5,000 records on a local benchmark topic—not end-to-end throughput. Recorded recovery tests cover an interrupted Spark batch and failed warehouse publication.
+
+[Repository](https://github.com/Ibrahem-Ali-99/TITAN) · [Architecture](https://github.com/Ibrahem-Ali-99/TITAN/blob/master/docs/architecture.md) · [Benchmark record](https://github.com/Ibrahem-Ali-99/TITAN/blob/master/benchmarks/day7-5000.json) · [Interactive showcase](https://ibrahem-ali-99.github.io/TITAN/) · [Showcase documentation](https://github.com/Ibrahem-Ali-99/TITAN/blob/master/docs/SHOWCASE.md)
+
+### 05 / VocalMind — Conversational AI & Speech Intelligence
+
+*Collaborative engineering project*
+
+A modular speech intelligence system designed around call-center and telecom use cases. It combines voice activity detection, transcription, speaker diarization, emotion recognition, retrieval-augmented generation and dashboards for reviewing conversational sessions.
+
+The explainability layer connects triggers and compliance verdicts to transcript spans and retrieved policy evidence.
+
+**Engineering:** WhisperX · pyannote · Silero VAD · LlamaIndex · Qdrant · Groq/Ollama · FastAPI · React · Docker Compose.
+
+[Repository and architecture](https://github.com/Ibrahem-Ali-99/VocalMind)
 
 ---
 
-## 📌 Featured Projects
+## Applied AI & research
 
-### 🔹 [LegalMind AI - المحامي الذكي](https://github.com/Ibrahem-Ali-99/LegalMind-AI)
-> A bilingual AI legal assistant using Google's Gemma models + Groq API, built on a custom pipeline. Supports Arabic queries and provides accurate legal analysis.  
-**Tech:** Streamlit · RAG · FAISS · PyTesseract · BeautifulSoup · Transformers
+| Project | Technical contribution |
+| :--- | :--- |
+| [NexusRAG](https://github.com/Ibrahem-Ali-99/NexusRAG) | Multimodal PDF retrieval with CLIP, BLIP, ChromaDB and Streamlit. |
+| [LegalMind AI](https://github.com/Ibrahem-Ali-99/LegalMind-AI) | Arabic legal question answering over Egyptian legal texts, with retrieval, citations and abstention. |
+| [Advanced IR Benchmarking](https://github.com/Ibrahem-Ali-99/Advanced-IR-System-Benchmark) | Comparative classical and neural retrieval experiments using PyTerrier and the Vaswani collection. |
+| [Explainable Employee Attrition Prediction](https://github.com/Ibrahem-Ali-99/XAI-in-Employee-Attrition-Prediction) | Comparative study of 12 ML models on the IBM attrition dataset with explainability analysis. |
+| [Nature-Inspired Computation](https://github.com/Ibrahem-Ali-99/Nature-Inspired-Computation) | Metaheuristic optimization of deep learning and explainability on image classification. |
+| [Deep Learning Optimizer Study](https://github.com/Ibrahem-Ali-99/A-Comparative-Study-of-Deep-Learning-Optimizers-Adam-AdamW-and-Adamax) | From-scratch Adam, AdamW and Adamax implementations and comparative experiments. |
+| [Computer Vision Projects](https://github.com/Ibrahem-Ali-99/Computer-Vision-Projects) | Object tracking, SIFT feature matching, frequency-domain filtering and morphological operations. |
+
+## Engineering toolkit
+
+| Discipline | Technologies and methods |
+| :--- | :--- |
+| **AI & LLM systems** | Agentic RAG, hybrid retrieval, embeddings, reranking, model routing, evaluation, MCP, Ollama, LlamaIndex |
+| **Backend & architecture** | Python, SQL, FastAPI, Pydantic, SQLAlchemy, Alembic, REST APIs, modular monoliths, microservices |
+| **Data engineering** | Kafka, Spark, ClickHouse, PostgreSQL, MinIO, Parquet, dbt, Dagster, ETL, data quality and lineage |
+| **Automation & integration** | n8n, human-in-the-loop workflows, CRM integration, deterministic validation, approval and audit trails |
+| **Frontend & product** | TypeScript, React, Next.js, Tailwind CSS, Streamlit, Gradio |
+| **ML & speech/vision** | PyTorch, TensorFlow, scikit-learn, Transformers, WhisperX, OpenCV, explainable AI |
+| **Delivery & reliability** | Docker Compose, GitHub Actions, pytest, Playwright, Prometheus, Grafana, reproducible benchmarks |
+
+## Engineering principles
+
+- **Measure before claiming:** keep benchmark scope, holdouts, acceptance thresholds and negative results visible.
+- **Control consequential actions:** separate model proposals from authorization, validation and execution.
+- **Design for failure:** make retries, recovery, data consistency and operational boundaries explicit.
+
+The featured platforms are engineering portfolio projects, not claims of commercial deployments or customer outcomes. Screenshots use synthetic or recorded demonstration data. Public interactive showcases are static, fixture-backed interfaces rather than live inference or workflow services.
 
 ---
 
-### 🔹 [NexusRAG 🤖✨](https://github.com/Ibrahem-Ali-99/NexusRAG)
-> A multimodal RAG system that processes and understands both text & image content in PDF files.  
-**Tech:** Streamlit · Groq API · CLIP · BLIP · ChromaDB · Sentence Transformers
+## Connect
 
----
+Interested in AI engineering, LLM infrastructure, business automation and data-intensive software projects.
 
-### 🔹 [Computer Vision Projects 📷](https://github.com/Ibrahem-Ali-99/Computer-Vision-Projects)
-> A diverse collection of vision projects including:
-- **YOLO + DeepSORT** object tracking  
-- **SIFT** feature matching  
-- **Fourier Filters & Morphological Ops**  
-📺 [Demo Videos](https://drive.google.com/drive/folders/16R_5C1iovPzOckQm4AEpYBMZZNFF1wIh?dmr=1)
-
----
-
-### 🔹 [Explainable AI: Employee Attrition](https://github.com/Ibrahem-Ali-99/XAI-in-Employee-Attrition-Prediction)
-> Compare 12 ML models with XAI methods on the IBM Attrition Dataset. Explains why a model predicts an employee will leave.  
-**Tech:** SHAP · scikit-learn · XGBoost · LDA · MLP · Visualizations
-
----
-
-### 🔹 [Advanced IR Benchmarking 🔍](https://github.com/Ibrahem-Ali-99/Advanced-IR-System-Benchmark)
-> Classic vs Neural IR methods (BM25, RM3, SBERT, MonoBERT, DuoBERT) evaluated on Vaswani dataset using PyTerrier.  
-Includes custom neural query expansion and interactive Gradio demo.  
-**Tech:** PyTerrier · SBERT · BERT · Gradio
-
+[LinkedIn](https://www.linkedin.com/in/ibrahem-ali-723059280/) · [Email](mailto:ibrahemali773@gmail.com)
