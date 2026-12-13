@@ -30,7 +30,7 @@ A multi-tenant workspace combining customer management, document and CRM-grounde
 
 **Evidence:** Recall@5 of **92.86%** on Plover Dock and **80.56%** on the later Orry Beacon acceptance set. Orry Beacon recorded 100% abstention and 50% factual correctness under the evaluated configuration; retrieval and answer quality remain distinct. The release is not a commercial deployment.
 
-[Repository](https://github.com/Ibrahem-Ali-99/ATLAS) · [Architecture](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/architecture.md) · [Retrieval evaluation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/assistant-rag-evaluation.md) · [Static showcase documentation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/SHOWCASE.md)
+[Repository](https://github.com/Ibrahem-Ali-99/ATLAS) · [Architecture](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/architecture.md) · [Retrieval evaluation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/assistant-rag-evaluation.md) · [Interactive showcase](https://ibrahem-ali-99.github.io/ATLAS/) · [Static showcase documentation](https://github.com/Ibrahem-Ali-99/ATLAS/blob/main/docs/SHOWCASE.md)
 
 ### 02 / NEXUS — Enterprise AI Gateway
 
